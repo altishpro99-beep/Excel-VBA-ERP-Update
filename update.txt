@@ -1,2 +1,2 @@
-1.0.1
-https://github.com/altishpro99-beep/Excel-VBA-ERP-Update/releases/download/v1.0.1/App.xlsm
+1.0.2
+https://github.com/altishpro99-beep/Excel-VBA-ERP-Update/releases/download/v1.0.2/App.xlsm
